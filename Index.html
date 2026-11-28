@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qadri Little Fashion | Kids Winter & Party Wear - Sheikhupura</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Fredoka for playful kids boutique typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for crisp icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        display: ['"Fredoka"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            500: '#2563eb',
+                            600: '#1d4ed8',
+                            700: '#1e3a8a',
+                            900: '#0f172a',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                        },
+                        emerald: {
+                            600: '#059669',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar & subtle utility transitions */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-6px); }
+        }
+        .animate-float {
+            animation: floatSlow 3.5s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-600 selection:text-white">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-gradient-to-r from-brand-900 via-brand-700 to-brand-600 text-white text-xs sm:text-sm py-2 px-4 text-center font-medium">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+            <span><i class="fa-solid fa-sparkles text-amber-300 mr-1.5"></i>New Winter & Wedding Party Collection 2026 Arrived!</span>
+            <span class="hidden sm:inline opacity-60">|</span>
+            <span><i class="fa-solid fa-location-dot text-amber-300 mr-1"></i>Landa Bazar, Near Allama Iqbal Park, Sheikhupura</span>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation Header -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+            <!-- Brand Logo (Official Circular Logo 124720_2.jpg) -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full overflow-hidden border-2 border-brand-700 shadow-md bg-white flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                    <img src="124720_2.jpg" alt="Qadri Little Fashion Kids Collection Logo"
+                         onerror="this.src='https://placehold.co/120x120/1e3a8a/ffffff?text=QLF'"
+                         class="w-full h-full object-cover">
+                </div>
+                <div>
+                    <h1 class="font-display font-bold text-lg sm:text-2xl tracking-tight text-brand-900 leading-none">
+                        Qadri <span class="text-brand-600">Little Fashion</span>
+                    </h1>
+                    <p class="text-[11px] sm:text-xs text-slate-500 font-semibold mt-0.5">Kids Collection • Sheikhupura</p>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-600">
+                <a href="#catalog" class="hover:text-brand-600 transition-colors">Shop Collection</a>
+                <a href="#catalog" onclick="filterProducts('Winter Wear')" class="hover:text-brand-600 transition-colors">Winter Suits</a>
+                <a href="#catalog" onclick="filterProducts('Party Frocks')" class="hover:text-brand-600 transition-colors">Party Frocks</a>
+                <a href="#payment-methods" class="hover:text-brand-600 transition-colors">Payment Methods</a>
+                <a href="#store-info" class="hover:text-brand-600 transition-colors">Visit Store</a>
+            </nav>
+
+            <!-- Action Buttons (Directions & Cart Drawer Trigger) -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <a href="https://maps.app.goo.gl/558LDNyNT5HnKiW28?g_st=ac" target="_blank" rel="noopener noreferrer"
+                   class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 transition-colors">
+                    <i class="fa-solid fa-map-location-dot text-brand-600"></i>
+                    <span>Find Shop</span>
+                </a>
+
+                <button onclick="toggleCart(true)" aria-label="Open Inquiry Cart"
+                        class="relative inline-flex items-center gap-2.5 px-4 py-2.5 rounded-2xl bg-brand-900 hover:bg-brand-600 text-white font-semibold text-sm shadow-md transition-all active:scale-95">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="hidden sm:inline">Order Bag</span>
+                    <span id="cart-badge" class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 rounded-full bg-amber-400 text-slate-950 text-xs font-extrabold">
+                        0
+                    </span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-sky-50 via-blue-50/70 to-amber-50/60 border-b border-slate-200/60">
+        <!-- Decorative Background Blobs -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-brand-200/50 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-amber-200/40 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 lg:py-20 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <!-- Hero Copy -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-5">
+                    <!-- Official Brand Logo & Status Pill -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3">
+                        <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full overflow-hidden border-4 border-white shadow-lg bg-white shrink-0">
+                            <img src="124720_2.jpg" alt="Qadri Little Fashion Official Crest"
+                                 onerror="this.src='https://placehold.co/160x160/1e3a8a/ffffff?text=QLF'"
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-brand-200 shadow-sm text-brand-700 text-xs sm:text-sm font-bold">
+                            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+                            <span>Open Today in Sheikhupura • 8:00 AM – 9:00 PM</span>
+                        </div>
+                    </div>
+
+                    <h2 class="font-display font-bold text-3xl sm:text-5xl lg:text-6xl text-brand-900 leading-[1.12]">
+                        Cozy Winter & Festive <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-sky-500">Kids Collection</span>
+                    </h2>
+
+                    <p class="text-slate-600 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Discover adorable faux-fur winter suits, warm knitted tracksuits, denim teddy dungarees, and sparkling party frocks for babies, boys, and girls—right at <strong class="text-slate-800">Landa Bazar, near Allama Iqbal Park</strong>.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
+                        <a href="#catalog"
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm sm:text-base shadow-lg shadow-brand-600/25 transition-all hover:-translate-y-0.5">
+                            <span>Browse 10 Featured Outfits</span>
+                            <i class="fa-solid fa-arrow-down"></i>
+                        </a>
+                        <a href="#payment-methods"
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-white hover:bg-slate-100 text-slate-800 border border-slate-200 font-bold text-sm sm:text-base shadow-sm transition-all">
+                            <i class="fa-solid fa-wallet text-emerald-600"></i>
+                            <span>Easypaisa & Meezan Bank</span>
+                        </a>
+                    </div>
+
+                    <!-- Dual WhatsApp Order Helplines -->
+                    <div class="pt-1 flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
+                        <button type="button" onclick="openDirectWhatsAppInquiry('923271279003')"
+                                class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-emerald-600/10 hover:bg-emerald-600/20 text-emerald-800 border border-emerald-600/25 text-xs font-bold transition-colors">
+                            <i class="fa-brands fa-whatsapp text-emerald-600 text-sm"></i>
+                            <span>WhatsApp 1: 0327-1279003</span>
+                        </button>
+                        <button type="button" onclick="openDirectWhatsAppInquiry('923249434640')"
+                                class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-emerald-600/10 hover:bg-emerald-600/20 text-emerald-800 border border-emerald-600/25 text-xs font-bold transition-colors">
+                            <i class="fa-brands fa-whatsapp text-emerald-600 text-sm"></i>
+                            <span>WhatsApp 2: 0324-9434640</span>
+                        </button>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="grid grid-cols-3 gap-3 pt-4 max-w-lg mx-auto lg:mx-0 text-left">
+                        <div class="bg-white/85 backdrop-blur-sm p-3 rounded-2xl border border-slate-200/70">
+                            <p class="text-xs text-slate-500 font-medium">Age Groups</p>
+                            <p class="text-sm font-bold text-slate-900 mt-0.5">1 to 10 Years</p>
+                        </div>
+                        <div class="bg-white/85 backdrop-blur-sm p-3 rounded-2xl border border-slate-200/70">
+                            <p class="text-xs text-slate-500 font-medium">Easy Payments</p>
+                            <p class="text-sm font-bold text-emerald-700 mt-0.5">Easypaisa / Bank</p>
+                        </div>
+                        <div class="bg-white/85 backdrop-blur-sm p-3 rounded-2xl border border-slate-200/70">
+                            <p class="text-xs text-slate-500 font-medium">Local Pickup</p>
+                            <p class="text-sm font-bold text-slate-900 mt-0.5">Sheikhupura</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Featured Visual Collage -->
+                <div class="lg:col-span-5">
+                    <div class="grid grid-cols-2 gap-3.5 sm:gap-4 max-w-md mx-auto">
+                        <div class="space-y-3.5 sm:space-y-4">
+                            <div class="rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-white aspect-[3/4] relative group">
+                                <img src="125144.jpg" alt="Golden Embroidered Pearl Net Party Frock"
+                                     onerror="this.src='https://placehold.co/400x530/fef3c7/b45309?text=Golden+Party+Frock'"
+                                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <span class="absolute bottom-2.5 left-2.5 bg-white/95 backdrop-blur px-2.5 py-1 rounded-xl text-[11px] font-bold text-amber-700 shadow">
+                                    ✨ Party Wear
+                                </span>
+                            </div>
+                            <div class="rounded-3xl overflow-hidden shadow-lg border-4 border-white bg-white aspect-square relative group">
+                                <img src="125142.jpg" alt="Denim Dungaree & White Tee Set with 3D Plush Teddy Bear"
+                                     onerror="this.src='https://placehold.co/400x400/e0f2fe/0369a1?text=Teddy+Dungaree'"
+                                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <span class="absolute bottom-2.5 left-2.5 bg-white/95 backdrop-blur px-2.5 py-1 rounded-xl text-[11px] font-bold text-sky-700 shadow">
+                                    🧸 Baby & Toddler
+                                </span>
+                            </div>
+                        </div>
+                        <div class="space-y-3.5 sm:space-y-4 pt-6">
+                            <div class="rounded-3xl overflow-hidden shadow-lg border-4 border-white bg-white aspect-square relative group">
+                                <img src="125150.jpg" alt="Maroon Plush Faux Fur & Velvet Winter Suit"
+                                     onerror="this.src='https://placehold.co/400x400/ffe4e6/be123c?text=Velvet+Winter+Suit'"
+                                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <span class="absolute bottom-2.5 left-2.5 bg-white/95 backdrop-blur px-2.5 py-1 rounded-xl text-[11px] font-bold text-rose-700 shadow">
+                                    ❄️ Faux Fur & Velvet
+                                </span>
+                            </div>
+                            <div class="rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-white aspect-[3/4] relative group">
+                                <img src="125149.jpg" alt="Black & Magenta Quilted Velvet Classic Wear Suit"
+                                     onerror="this.src='https://placehold.co/400x530/1e293b/f8fafc?text=Boys+Velvet+Suit'"
+                                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <span class="absolute bottom-2.5 left-2.5 bg-white/95 backdrop-blur px-2.5 py-1 rounded-xl text-[11px] font-bold text-slate-900 shadow">
+                                    🧥 Boys Classic
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Product Catalog Section -->
+    <main id="catalog" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <!-- Section Header & Interactive Filters -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8 sm:mb-10">
+            <div>
+                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-600">In-Store Showcase</span>
+                <h3 class="font-display font-bold text-2xl sm:text-4xl text-slate-900 mt-1">Latest Kids Collection</h3>
+                <p class="text-slate-500 text-sm sm:text-base mt-1">Select an age/size and add outfits to your inquiry bag to check stock or order via WhatsApp.</p>
+            </div>
+
+            <!-- Category Filter Pills -->
+            <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="tablist" aria-label="Product Categories">
+                <button onclick="filterProducts('All')" data-category="All"
+                        class="filter-btn active px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-bold whitespace-nowrap transition-all bg-slate-900 text-white shadow-sm">
+                    All Outfits (10)
+                </button>
+                <button onclick="filterProducts('Winter Wear')" data-category="Winter Wear"
+                        class="filter-btn px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-bold whitespace-nowrap transition-all bg-white text-slate-700 border border-slate-200 hover:border-brand-400">
+                    ❄️ Winter Wear
+                </button>
+                <button onclick="filterProducts('Party Frocks')" data-category="Party Frocks"
+                        class="filter-btn px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-bold whitespace-nowrap transition-all bg-white text-slate-700 border border-slate-200 hover:border-brand-400">
+                    ✨ Party Frocks
+                </button>
+                <button onclick="filterProducts('Toddler & Boys')" data-category="Toddler & Boys"
+                        class="filter-btn px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-bold whitespace-nowrap transition-all bg-white text-slate-700 border border-slate-200 hover:border-brand-400">
+                    🧸 Toddler & Boys
+                </button>
+            </div>
+        </div>
+
+        <!-- Product Grid (Populated via JS with all 10 exact images) -->
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+            <!-- Product cards injected dynamically -->
+        </div>
+    </main>
+
+    <!-- Official Payment Methods Section (Easypaisa & Meezan Bank) -->
+    <section id="payment-methods" class="bg-gradient-to-b from-slate-50 to-white border-t border-slate-200/80 py-14 sm:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-extrabold uppercase tracking-wider">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>Fast & Verified Digital Transfers</span>
+                </span>
+                <h3 class="font-display font-bold text-2xl sm:text-4xl text-brand-900 mt-2">Official Payment Methods</h3>
+                <p class="text-slate-600 text-sm sm:text-base mt-2">
+                    Pay easily via <strong>Easypaisa</strong> or <strong>Meezan Bank</strong> for advance booking, home delivery across Pakistan, or pay cash at our Sheikhupura shop.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                <!-- Easypaisa Card -->
+                <div class="bg-white rounded-3xl border-2 border-emerald-500/30 p-6 sm:p-8 shadow-md hover:shadow-xl transition-shadow flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute -right-8 -top-8 w-32 h-32 bg-emerald-500/10 rounded-full pointer-events-none"></div>
+                    <div>
+                        <div class="flex items-center justify-between gap-3 mb-5">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 rounded-2xl bg-emerald-600 text-white flex items-center justify-center text-xl font-bold shadow-sm">
+                                    <i class="fa-solid fa-mobile-screen-button"></i>
+                                </div>
+                                <div>
+                                    <span class="inline-block px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[11px] font-extrabold uppercase">Mobile Wallet</span>
+                                    <h4 class="font-display font-bold text-xl text-slate-900 mt-0.5">Easypaisa Account</h4>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-emerald-50/80 border border-emerald-200 rounded-2xl p-4 space-y-2">
+                            <span class="block text-xs font-bold text-emerald-800 uppercase tracking-wide">Easypaisa Account Number</span>
+                            <div class="flex items-center justify-between gap-3">
+                                <code class="font-mono font-extrabold text-lg sm:text-xl text-slate-900 tracking-wider">03271279003</code>
+                                <button type="button" onclick="copyText('03271279003', 'Easypaisa Number')"
+                                        class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-xs transition-all active:scale-95 shrink-0">
+                                    <i class="fa-regular fa-copy"></i>
+                                    <span>Copy</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="text-xs text-slate-500 mt-4 flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-emerald-600 text-sm"></i>
+                        <span>Send payment screenshot on WhatsApp (<strong>0327-1279003</strong> or <strong>0324-9434640</strong>) after transfer.</span>
+                    </p>
+                </div>
+
+                <!-- Meezan Bank Card -->
+                <div class="bg-white rounded-3xl border-2 border-purple-700/30 p-6 sm:p-8 shadow-md hover:shadow-xl transition-shadow flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute -right-8 -top-8 w-32 h-32 bg-purple-600/10 rounded-full pointer-events-none"></div>
+                    <div>
+                        <div class="flex items-center justify-between gap-3 mb-5">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-purple-800 to-purple-950 text-amber-400 flex items-center justify-center text-xl font-bold shadow-sm">
+                                    <i class="fa-solid fa-building-columns"></i>
+                                </div>
+                                <div>
+                                    <span class="inline-block px-2.5 py-0.5 rounded-full bg-purple-100 text-purple-900 text-[11px] font-extrabold uppercase">Bank Transfer / Raast</span>
+                                    <h4 class="font-display font-bold text-xl text-slate-900 mt-0.5">Meezan Bank</h4>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="space-y-3">
+                            <!-- Account Number Box -->
+                            <div class="bg-purple-50/70 border border-purple-200 rounded-2xl p-3.5">
+                                <span class="block text-[11px] font-bold text-purple-900 uppercase tracking-wide">Account Number</span>
+                                <div class="flex items-center justify-between gap-2 mt-1">
+                                    <code class="font-mono font-extrabold text-sm sm:text-base text-slate-900 tracking-wide break-all">0002700112056699</code>
+                                    <button type="button" onclick="copyText('0002700112056699', 'Meezan Account Number')"
+                                            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-purple-800 hover:bg-purple-900 text-white text-xs font-bold shadow-xs transition-all active:scale-95 shrink-0">
+                                        <i class="fa-regular fa-copy"></i>
+                                        <span>Copy</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- IBAN Box -->
+                            <div class="bg-amber-50/70 border border-amber-200 rounded-2xl p-3.5">
+                                <span class="block text-[11px] font-bold text-amber-900 uppercase tracking-wide">IBAN Number</span>
+                                <div class="flex items-center justify-between gap-2 mt-1">
+                                    <code class="font-mono font-extrabold text-xs sm:text-sm text-slate-900 tracking-wide break-all">PK98MEZN0002700112056699</code>
+                                    <button type="button" onclick="copyText('PK98MEZN0002700112056699', 'Meezan IBAN')"
+                                            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 text-xs font-bold shadow-xs transition-all active:scale-95 shrink-0">
+                                        <i class="fa-regular fa-copy"></i>
+                                        <span>Copy</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="text-xs text-slate-500 mt-4 flex items-center gap-2">
+                        <i class="fa-solid fa-circle-check text-purple-700 text-sm"></i>
+                        <span>Supports all Pakistani bank apps & Raast instant transfers.</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Store Information & Location Section -->
+    <section id="store-info" class="bg-white border-t border-slate-200/80 py-14 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-br from-brand-900 via-slate-900 to-brand-900 rounded-3xl overflow-hidden shadow-2xl text-white">
+                <div class="grid grid-cols-1 lg:grid-cols-12">
+                    <!-- Store Address & Direct Actions -->
+                    <div class="lg:col-span-7 p-7 sm:p-10 lg:p-12 flex flex-col justify-between space-y-8">
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-4">
+                                <img src="124720_2.jpg" alt="Qadri Little Fashion Logo"
+                                     onerror="this.src='https://placehold.co/120x120/1e3a8a/ffffff?text=QLF'"
+                                     class="w-16 h-16 rounded-full border-2 border-amber-400 bg-white object-cover shrink-0 shadow-md">
+                                <div>
+                                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-500/20 border border-brand-400/30 text-brand-200 text-xs font-bold mb-1">
+                                        <i class="fa-solid fa-shop"></i>
+                                        <span>Visit Our Retail Shop in Sheikhupura</span>
+                                    </div>
+                                    <h3 class="font-display font-bold text-2xl sm:text-4xl text-white">
+                                        Qadri Little Fashion
+                                    </h3>
+                                </div>
+                            </div>
+                            <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl">
+                                Conveniently situated near Allama Iqbal Park in Sheikhupura. Visit us in person to feel the soft velvet, plush faux-fur, and delicate embroidery—or message us online to reserve your child's size before visiting!
+                            </p>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+                                <div class="flex items-center gap-2.5 text-amber-400 font-bold text-sm mb-1.5">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <span>Shop Address</span>
+                                </div>
+                                <p class="text-sm text-slate-200 leading-relaxed">
+                                    Street No. 3, Kadam Hussain Road, Landa Bazar, near Allama Iqbal Park, Sheikhupura, 39350
+                                </p>
+                                <p class="text-xs text-slate-400 mt-1.5 font-mono">Plus Code: PX6M+5VR</p>
+                            </div>
+
+                            <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+                                <div class="flex items-center gap-2.5 text-emerald-400 font-bold text-sm mb-1.5">
+                                    <i class="fa-solid fa-truck-fast"></i>
+                                    <span>Online Orders & Payment</span>
+                                </div>
+                                <ul class="text-sm text-slate-200 space-y-1">
+                                    <li>• WhatsApp 1: <span class="font-mono text-emerald-300">0327 1279003</span></li>
+                                    <li>• WhatsApp 2: <span class="font-mono text-emerald-300">0324 9434640</span></li>
+                                    <li>• Easypaisa, Meezan Bank & In-Store Pickup</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row flex-wrap gap-3 pt-2">
+                            <a href="https://maps.app.goo.gl/558LDNyNT5HnKiW28?g_st=ac" target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-2xl bg-brand-600 hover:bg-brand-500 text-white font-bold text-sm shadow-lg transition-all">
+                                <i class="fa-solid fa-diamond-turn-right text-base"></i>
+                                <span>Google Maps</span>
+                            </a>
+                            <button onclick="openDirectWhatsAppInquiry('923271279003')"
+                                    class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm shadow-lg transition-all">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>WhatsApp 1 (0327-1279003)</span>
+                            </button>
+                            <button onclick="openDirectWhatsAppInquiry('923249434640')"
+                                    class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-teal-600 hover:bg-teal-500 text-white font-bold text-sm shadow-lg transition-all">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>WhatsApp 2 (0324-9434640)</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Weekly Opening Hours Card -->
+                    <div class="lg:col-span-5 bg-white/5 border-t lg:border-t-0 lg:border-l border-white/10 p-7 sm:p-10 lg:p-12 flex flex-col justify-center">
+                        <div class="flex items-center justify-between mb-5">
+                            <h4 class="font-display font-bold text-xl text-white flex items-center gap-2">
+                                <i class="fa-regular fa-clock text-amber-400"></i>
+                                <span>Opening Hours</span>
+                            </h4>
+                            <span class="px-2.5 py-1 rounded-lg bg-emerald-500/20 text-emerald-300 text-xs font-bold border border-emerald-400/30">
+                                Open Today
+                            </span>
+                        </div>
+
+                        <ul class="space-y-2.5 text-sm">
+                            <li class="flex justify-between items-center py-2 border-b border-white/10">
+                                <span class="text-slate-300">Monday</span>
+                                <span class="font-semibold text-white">8:00 AM – 9:00 PM</span>
+                            </li>
+                            <li class="flex justify-between items-center py-2 border-b border-white/10">
+                                <span class="text-slate-300">Tuesday</span>
+                                <span class="font-semibold text-white">8:00 AM – 9:00 PM</span>
+                            </li>
+                            <li class="flex justify-between items-center py-2 border-b border-white/10">
+                                <span class="text-slate-300">Wednesday</span>
+                                <span class="font-semibold text-white">8:30 AM – 9:00 PM</span>
+                            </li>
+                            <li class="flex justify-between items-center py-2 border-b border-white/10">
+                                <span class="text-amber-300 font-medium">Thursday</span>
+                                <span class="font-semibold text-amber-300">8:00 AM – 8:00 PM</span>
+                            </li>
+                            <li class="flex justify-between items-center py-2 border-b border-white/10">
+                                <span class="text-slate-300">Friday</span>
+                                <span class="font-semibold text-white">8:30 AM – 9:00 PM</span>
+                            </li>
+                            <li class="flex justify-between items-center py-2 border-b border-white/10 bg-white/10 px-3 rounded-xl">
+                                <span class="text-white font-bold">Saturday (Today)</span>
+                                <span class="font-bold text-emerald-300">8:00 AM – 9:00 PM</span>
+                            </li>
+                            <li class="flex justify-between items-center py-2">
+                                <span class="text-slate-300">Sunday</span>
+                                <span class="font-semibold text-white">8:00 AM – 9:00 PM</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-10 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+            <div class="flex items-center gap-3 text-white font-display font-bold text-base">
+                <img src="124720_2.jpg" alt="Qadri Little Fashion Logo"
+                     onerror="this.src='https://placehold.co/80x80/1e3a8a/ffffff?text=QLF'"
+                     class="w-9 h-9 rounded-full object-cover border border-white/30 bg-white">
+                <span>Qadri Little Fashion • Kids Collection</span>
+            </div>
+            <div class="text-center space-y-1">
+                <p>Street No. 3, Kadam Hussain Road, Landa Bazar, near Allama Iqbal Park, Sheikhupura</p>
+                <p class="text-emerald-400 font-semibold">
+                    Online Orders WhatsApp:
+                    <a href="https://wa.me/923271279003" target="_blank" rel="noopener noreferrer" class="underline hover:text-emerald-300">0327-1279003</a>
+                    &bull;
+                    <a href="https://wa.me/923249434640" target="_blank" rel="noopener noreferrer" class="underline hover:text-emerald-300">0324-9434640</a>
+                </p>
+            </div>
+            <p>&copy; 2026 Qadri Little Fashion. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Product Quick-View Image Lightbox Modal -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4" onclick="closeLightbox(event)">
+            <!-- Customer Details & Payment Method Form -->
+            <div id="checkout-form-section" class="border-t border-slate-200 pt-5 space-y-3.5">
+                <h5 class="font-bold text-sm text-slate-900 flex items-center gap-2">
+                    <i class="fa-solid fa-user-check text-brand-600"></i>
+                    <span>Parent / Customer & Payment Details</span>
+                </h5>
+
+                <div>
+                    <label for="cust-name" class="block text-xs font-semibold text-slate-600 mb-1">Your Name *</label>
+                    <input type="text" id="cust-name" placeholder="e.g., Ayesha Tariq / Muhammad Usman"
+                           class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500">
+                </div>
+
+                <div>
+                    <label for="cust-phone" class="block text-xs font-semibold text-slate-600 mb-1">Mobile / WhatsApp Number *</label>
+                    <input type="tel" id="cust-phone" placeholder="e.g., 0300-1234567"
+                           class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500">
+                </div>
+
+                <div>
+                    <label for="cust-delivery" class="block text-xs font-semibold text-slate-600 mb-1">Order Method</label>
+                    <select id="cust-delivery"
+                            class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand-500">
+                        <option value="Shop Pickup (Landa Bazar, Sheikhupura)">Shop Pickup (Landa Bazar, Sheikhupura)</option>
+                        <option value="Home Delivery in Sheikhupura">Home Delivery in Sheikhupura</option>
+                        <option value="Delivery (Other City in Pakistan)">Delivery (Other City in Pakistan)</option>
+                    </select>
+                </div>
+
+                <!-- Interactive Payment Method Selector -->
+                <div>
+                    <label for="cust-payment" class="block text-xs font-semibold text-slate-600 mb-1">Payment Method *</label>
+                    <select id="cust-payment" onchange="handlePaymentMethodChange()"
+                            class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold bg-white focus:outline-none focus:ring-2 focus:ring-brand-500">
+                        <option value="Easypaisa (03271279003)">Easypaisa Transfer (03271279003)</option>
+                        <option value="Meezan Bank (0002700112056699)">Meezan Bank Transfer / IBAN</option>
+                        <option value="Cash on Pickup / Local Delivery">Cash on Pickup / Local Delivery</option>
+                    </select>
+                </div>
+
+                <!-- Dynamic Easypaisa Account Box inside Drawer -->
+                <div id="drawer-easypaisa-box" class="bg-emerald-50 border border-emerald-200 rounded-2xl p-3.5 space-y-2">
+                    <div class="flex items-center justify-between">
+                        <span class="text-[11px] font-extrabold text-emerald-800 uppercase flex items-center gap-1.5">
+                            <i class="fa-solid fa-mobile-screen-button"></i> Easypaisa Account
+                        </span>
+                        <button type="button" onclick="copyText('03271279003', 'Easypaisa Number')"
+                                class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] font-bold flex items-center gap-1">
+                            <i class="fa-regular fa-copy"></i> Copy
+                        </button>
+                    </div>
+                    <p class="font-mono font-extrabold text-sm text-slate-900">03271279003</p>
+                    <p class="text-[11px] text-emerald-800 leading-snug">
+                        Please attach your Easypaisa payment screenshot on WhatsApp when sending your order.
+                    </p>
+                </div>
+
+                <!-- Dynamic Meezan Bank Account Box inside Drawer -->
+                <div id="drawer-meezan-box" class="hidden bg-purple-50 border border-purple-200 rounded-2xl p-3.5 space-y-2.5">
+                    <div class="flex items-center justify-between">
+                        <span class="text-[11px] font-extrabold text-purple-900 uppercase flex items-center gap-1.5">
+                            <i class="fa-solid fa-building-columns"></i> Meezan Bank Details
+                        </span>
+                    </div>
+                    <div class="bg-white/80 rounded-xl p-2 border border-purple-100 flex items-center justify-between gap-2">
+                        <div class="min-w-0">
+                            <span class="block text-[10px] font-bold text-slate-500">Account No:</span>
+                            <code class="font-mono font-bold text-xs text-slate-900">0002700112056699</code>
+                        </div>
+                        <button type="button" onclick="copyText('0002700112056699', 'Meezan Account Number')"
+                                class="px-2.5 py-1 rounded-lg bg-purple-800 hover:bg-purple-900 text-white text-[11px] font-bold shrink-0">
+                            Copy
+                        </button>
+                    </div>
+                    <div class="bg-white/80 rounded-xl p-2 border border-purple-100 flex items-center justify-between gap-2">
+                        <div class="min-w-0">
+                            <span class="block text-[10px] font-bold text-slate-500">IBAN:</span>
+                            <code class="font-mono font-bold text-[11px] text-slate-900 break-all">PK98MEZN0002700112056699</code>
+                        </div>
+                        <button type="button" onclick="copyText('PK98MEZN0002700112056699', 'Meezan IBAN')"
+                                class="px-2.5 py-1 rounded-lg bg-amber-500 hover:bg-amber-600 text-slate-950 text-[11px] font-bold shrink-0">
+                            Copy
+                        </button>
+                    </div>
+                    <p class="text-[11px] text-purple-900 leading-snug">
+                        Please attach your Meezan Bank transfer receipt screenshot on WhatsApp after sending.
+                    </p>
+                </div>
+
+                <div>
+                    <label for="cust-address" class="block text-xs font-semibold text-slate-600 mb-1">Address / Notes (Optional for Pickup)</label>
+                    <textarea id="cust-address" rows="2" placeholder="House/Street, Mohalla, Sheikhupura or City..."
+                              class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500"></textarea>
+                </div>
+            </div>
+        </div>
+
+        <!-- Drawer Footer Checkout Buttons -->
+        <div class="p-5 border-t border-slate-200 bg-slate-50 space-y-3">
+            <div class="flex items-center justify-between text-sm">
+                <span class="text-slate-600 font-medium">Estimated Total:</span>
+                <span id="cart-total" class="font-display font-bold text-xl text-slate-900">Rs. 0</span>
+            </div>
+            <p class="text-[11px] text-slate-500">
+                *Choose either WhatsApp order desk below to confirm size availability & final price.
+            </p>
+            <div class="grid grid-cols-1 gap-2">
+                <button onclick="sendWhatsAppOrder('923271279003')"
+                        class="w-full py-3 px-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm shadow-md shadow-emerald-600/20 flex items-center justify-center gap-2 transition-all active:scale-98">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Order via WhatsApp 1 (0327-1279003)</span>
+                </button>
+                <button onclick="sendWhatsAppOrder('923249434640')"
+                        class="w-full py-3 px-4 rounded-2xl bg-teal-600 hover:bg-teal-700 text-white font-bold text-xs sm:text-sm shadow-md shadow-teal-600/20 flex items-center justify-center gap-2 transition-all active:scale-98">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Order via WhatsApp 2 (0324-9434640)</span>
+                </button>
+                <button onclick="copyOrderSummary()"
+                        class="w-full py-2.5 px-4 rounded-2xl bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-semibold text-xs flex items-center justify-center gap-2 transition-colors">
+                    <i class="fa-regular fa-copy"></i>
+                    <span>Copy Order List to Clipboard</span>
+                </button>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Custom Non-Intrusive Toast Notification -->
+    <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 translate-y-4">
+        <div class="bg-slate-900 text-white px-5 py-3 rounded-2xl shadow-xl flex items-center gap-2.5 text-xs sm:text-sm font-semibold border border-white/10">
+            <i id="toast-icon" class="fa-solid fa-circle-check text-emerald-400 text-base"></i>
+            <span id="toast-msg">Added to your inquiry bag!</span>
+        </div>
+    </div>
+
+    <script>
+        /**
+         * Send Order directly to selected Qadri Little Fashion WhatsApp line
+         * @param {string} targetPhone - International format without '+' (e.g. '923271279003' or '923249434640')
+         */
+        function sendWhatsAppOrder(targetPhone = "923271279003") {
+            if (cart.length === 0) {
+                showToast("Please add at least one outfit to your bag first!", true);
+                return;
+            }
+            const message = buildOrderMessage();
+            const encoded = encodeURIComponent(message);
+            window.open(`https://wa.me/${targetPhone}?text=${encoded}`, "_blank", "noopener,noreferrer");
+        }
+
+        /**
+         * Direct WhatsApp General Inquiry from Hero or Store Section
+         * @param {string} targetPhone - International format without '+'
+         */
+        function openDirectWhatsAppInquiry(targetPhone = "923271279003") {
+            const msg = encodeURIComponent("Assalam-o-Alaikum Qadri Little Fashion! I saw your website and would like to ask about kids clothing availability at your Sheikhupura shop.");
+            window.open(`https://wa.me/${targetPhone}?text=${msg}`, "_blank", "noopener,noreferrer");
+        }
+        ];
+
+        // Application State
+        let activeCategory = "All";
+        let selectedSizes = {}; // { productId: "3-4 Yrs" }
+        let cart = []; // [{ id, title, image, size, price, qty }]
+
+        // Initialize default size selections
+        products.forEach(p => {
+            selectedSizes[p.id] = p.sizes[1] || p.sizes[0];
+        });
+
+        /**
+         * Render Product Cards based on active category filter
+         */
+        function renderProducts() {
+            const grid = document.getElementById("product-grid");
+            const filtered = activeCategory === "All"
+                ? products
+                : products.filter(p => p.category === activeCategory);
+
+            grid.innerHTML = filtered.map(product => {
+                const currentSize = selectedSizes[product.id];
+                const badgeColors = {
+                    "Winter Wear": "bg-rose-100 text-rose-700",
+                    "Party Frocks": "bg-amber-100 text-amber-800",
+                    "Toddler & Boys": "bg-sky-100 text-sky-700"
+                };
+                const badgeClass = badgeColors[product.category] || "bg-slate-100 text-slate-700";
+
+                return `
+                <article class="bg-white rounded-3xl border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group">
+                    <!-- Product Image Container -->
+                    <div class="relative aspect-[3/4] bg-slate-100 overflow-hidden cursor-pointer" onclick="openLightbox(${product.id})">
+                        <img src="${product.image}" alt="${product.title}" loading="lazy"
+                             onerror="this.src='https://placehold.co/450x600/f1f5f9/334155?text=${encodeURIComponent(product.title)}'"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        
+                        <!-- Top Badges -->
+                        <div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
+                            <span class="px-2.5 py-1 rounded-xl text-[11px] font-bold shadow-xs backdrop-blur-md bg-white/95 ${badgeClass}">
+                                ${product.category}
+                            </span>
+                        </div>
+                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-xl text-[11px] font-bold bg-slate-900/80 text-white backdrop-blur-xs">
+                            ${product.audience}
+                        </span>
+
+                        <!-- Quick Zoom Hint -->
+                        <button type="button" aria-label="Zoom Image"
+                                class="absolute bottom-3 right-3 w-9 h-9 rounded-full bg-white/90 hover:bg-white text-slate-800 shadow-md flex items-center justify-center opacity-90 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity">
+                            <i class="fa-solid fa-magnifying-glass-plus text-sm"></i>
+                        </button>
+                    </div>
+
+                    <!-- Card Details -->
+                    <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <h4 class="font-display font-bold text-base sm:text-lg text-slate-900 leading-snug line-clamp-2 group-hover:text-brand-600 transition-colors cursor-pointer"
+                                onclick="openLightbox(${product.id})">
+                                ${product.title}
+                            </h4>
+                            <p class="text-xs text-slate-500 mt-1.5 line-clamp-2 leading-relaxed">
+                                ${product.description}
+                            </p>
+                        </div>
+
+                        <div class="space-y-3.5 pt-2 border-t border-slate-100">
+                            <!-- Price Row -->
+                            <div class="flex items-baseline justify-between">
+                                <div>
+                                    <span class="text-[11px] text-slate-400 font-medium block">Est. Retail Price</span>
+                                    <span class="font-display font-bold text-lg text-slate-900">Rs. ${product.price.toLocaleString()}</span>
+                                </div>
+                                <span class="text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-lg">
+                                    In Stock
+                                </span>
+                            </div>
+
+                            <!-- Interactive Age/Size Pills -->
+                            <div>
+                                <span class="block text-[11px] font-bold text-slate-500 uppercase tracking-wide mb-1.5">Select Age / Size:</span>
+                                <div class="grid grid-cols-2 gap-1.5">
+                                    ${product.sizes.map(size => {
+                                        const isSelected = currentSize === size;
+                                        return `
+                                        <button type="button" onclick="selectSize(${product.id}, '${size}')"
+                                                class="py-1.5 px-2 rounded-xl text-xs font-bold border transition-all ${
+                                                    isSelected
+                                                    ? 'bg-brand-600 text-white border-brand-600 shadow-xs'
+                                                    : 'bg-slate-50 text-slate-700 border-slate-200 hover:border-brand-300'
+                                                }">
+                                            ${size}
+                                        </button>`;
+                                    }).join('')}
+                                </div>
+                            </div>
+
+                            <!-- Add to Inquiry Cart Button -->
+                            <button type="button" onclick="addToCart(${product.id})"
+                                    class="w-full py-3 px-4 rounded-2xl bg-slate-900 hover:bg-brand-600 text-white font-bold text-xs sm:text-sm shadow-sm transition-all flex items-center justify-center gap-2 active:scale-95">
+                                <i class="fa-solid fa-bag-shopping"></i>
+                                <span>Add to Inquiry Cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+                `;
+            }).join('');
+        }
+
+        /**
+         * Filter products by category
+         */
+        function filterProducts(category) {
+            activeCategory = category;
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                if (btn.dataset.category === category) {
+                    btn.className = "filter-btn active px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-bold whitespace-nowrap transition-all bg-slate-900 text-white shadow-sm";
+                } else {
+                    btn.className = "filter-btn px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-bold whitespace-nowrap transition-all bg-white text-slate-700 border border-slate-200 hover:border-brand-400";
+                }
+            });
+            renderProducts();
+        }
+
+        /**
+         * Select size for a given product
+         */
+        function selectSize(productId, size) {
+            selectedSizes[productId] = size;
+            renderProducts();
+        }
+
+        /**
+         * Add selected product & size to Inquiry Cart
+         */
+        function addToCart(productId, overrideSize = null) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+
+            const chosenSize = overrideSize || selectedSizes[productId] || product.sizes[0];
+            const existingIndex = cart.findIndex(item => item.id === productId && item.size === chosenSize);
+
+            if (existingIndex > -1) {
+                cart[existingIndex].qty += 1;
+            } else {
+                cart.push({
+                    id: product.id,
+                    title: product.title,
+                    image: product.image,
+                    size: chosenSize,
+                    price: product.price,
+                    qty: 1
+                });
+            }
+
+            updateCartUI();
+            showToast(`Added "${product.title}" (${chosenSize}) to bag`);
+        }
+
+        /**
+         * Update quantity or remove item from Cart
+         */
+        function updateCartQty(index, delta) {
+            if (!cart[index]) return;
+            cart[index].qty += delta;
+            if (cart[index].qty <= 0) {
+                cart.splice(index, 1);
+            }
+            updateCartUI();
+        }
+
+        /**
+         * Render Cart Drawer Items and Badge Count
+         */
+        function updateCartUI() {
+            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+            const totalAmount = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            document.getElementById("cart-badge").textContent = totalItems;
+            document.getElementById("cart-total").textContent = `Rs. ${totalAmount.toLocaleString()}`;
+
+            const container = document.getElementById("cart-items-container");
+
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-10 px-4 bg-slate-50 rounded-2xl border border-dashed border-slate-300">
+                        <div class="w-12 h-12 rounded-2xl bg-white shadow-xs flex items-center justify-center mx-auto text-slate-400 text-xl mb-3">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </div>
+                        <p class="font-bold text-slate-700 text-sm">Your inquiry bag is empty</p>
+                        <p class="text-xs text-slate-500 mt-1">Select your child's age/size on any outfit to add it here.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = cart.map((item, idx) => `
+                <div class="flex gap-3.5 p-3 rounded-2xl bg-slate-50 border border-slate-200/80 items-center">
+                    <img src="${item.image}" alt="${item.title}"
+                         onerror="this.src='https://placehold.co/100x120/e2e8f0/475569?text=Outfit'"
+                         class="w-16 h-20 rounded-xl object-cover bg-white border border-slate-200 shrink-0">
+                    <div class="flex-1 min-w-0">
+                        <h6 class="font-bold text-xs sm:text-sm text-slate-900 truncate">${item.title}</h6>
+                        <div class="flex items-center gap-2 mt-1">
+                            <span class="px-2 py-0.5 rounded-md bg-brand-100 text-brand-700 text-[11px] font-bold">
+                                Size: ${item.size}
+                            </span>
+                            <span class="text-xs font-bold text-slate-700">Rs. ${(item.price * item.qty).toLocaleString()}</span>
+                        </div>
+                        <div class="flex items-center gap-2 mt-2">
+                            <button onclick="updateCartQty(${idx}, -1)" aria-label="Decrease quantity"
+                                    class="w-7 h-7 rounded-lg bg-white border border-slate-300 hover:bg-slate-100 text-slate-700 font-bold text-xs flex items-center justify-center">
+                                -
+                            </button>
+                            <span class="text-xs font-bold w-5 text-center">${item.qty}</span>
+                            <button onclick="updateCartQty(${idx}, 1)" aria-label="Increase quantity"
+                                    class="w-7 h-7 rounded-lg bg-white border border-slate-300 hover:bg-slate-100 text-slate-700 font-bold text-xs flex items-center justify-center">
+                                +
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        /**
+         * Toggle Slide-out Cart Drawer
+         */
+        function toggleCart(open) {
+            const drawer = document.getElementById("cart-drawer");
+            const backdrop = document.getElementById("cart-backdrop");
+            if (open) {
+                backdrop.classList.remove("hidden");
+                requestAnimationFrame(() => {
+                    drawer.classList.remove("translate-x-full");
+                });
+            } else {
+                drawer.classList.add("translate-x-full");
+                setTimeout(() => {
+                    backdrop.classList.add("hidden");
+                }, 280);
+            }
+        }
+
+        /**
+         * Build formatted WhatsApp / Clipboard Order Message
+         */
+        function buildOrderMessage() {
+            const name = document.getElementById("cust-name").value.trim() || "Valued Customer";
+            const phone = document.getElementById("cust-phone").value.trim() || "Not provided";
+            const delivery = document.getElementById("cust-delivery").value;
+            const address = document.getElementById("cust-address").value.trim();
+
+            let lines = [
+                "*Assalam-o-Alaikum Qadri Little Fashion!* 👑",
+                "I would like to inquire/order the following kids outfits:",
+                ""
+            ];
+
+            let total = 0;
+            cart.forEach((item, index) => {
+                const sub = item.price * item.qty;
+                total += sub;
+                lines.push(`${index + 1}. *${item.title}*`);
+                lines.push(`   • Age/Size: ${item.size} | Qty: ${item.qty} | Est: Rs. ${sub.toLocaleString()}`);
+            });
+
+            lines.push("");
+            lines.push(`*Estimated Total:* Rs. ${total.toLocaleString()}`);
+            lines.push(`*Customer Name:* ${name}`);
+            lines.push(`*Contact:* ${phone}`);
+            lines.push(`*Method:* ${delivery}`);
+            if (address) {
+                lines.push(`*Address/Notes:* ${address}`);
+            }
+            lines.push("");
+            lines.push("Please confirm size availability & final price. Thank you!");
+
+            return lines.join("\n");
+        }
+
+        /**
+         * Send Order via WhatsApp
+         */
+        function sendWhatsAppOrder() {
+            if (cart.length === 0) {
+                showToast("Please add at least one outfit to your bag first!", true);
+                return;
+            }
+            const message = buildOrderMessage();
+            const encoded = encodeURIComponent(message);
+            // Opens WhatsApp share/chat with pre-filled itemized order list
+            window.open(`https://wa.me/?text=${encoded}`, "_blank", "noopener,noreferrer");
+        }
+
+        /**
+         * Direct WhatsApp General Inquiry from Store Section
+         */
+        function openDirectWhatsAppInquiry() {
+            const msg = encodeURIComponent("Assalam-o-Alaikum Qadri Little Fashion! I saw your website and would like to ask about kids clothing availability at your Sheikhupura shop.");
+            window.open(`https://wa.me/?text=${msg}`, "_blank", "noopener,noreferrer");
+        }
+
+        /**
+         * Copy Order Summary to Clipboard (using document.execCommand for broad compatibility)
+         */
+        function copyOrderSummary() {
+            if (cart.length === 0) {
+                showToast("Your inquiry bag is empty!", true);
+                return;
+            }
+            const text = buildOrderMessage();
+            const textarea = document.createElement("textarea");
+            textarea.value = text;
+            textarea.style.position = "fixed";
+            textarea.style.opacity = "0";
+            document.body.appendChild(textarea);
+            textarea.select();
+            try {
+                document.execCommand("copy");
+                showToast("Order summary copied to clipboard!");
+            } catch (err) {
+                showToast("Could not copy text automatically.", true);
+            }
+            document.body.removeChild(textarea);
+        }
+
+        /**
+         * Lightbox Quick-View Modal
+         */
+        function openLightbox(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+
+            document.getElementById("lightbox-img").src = product.image;
+            document.getElementById("lightbox-badge").textContent = `${product.category} • ${product.audience}`;
+            document.getElementById("lightbox-title").textContent = product.title;
+            document.getElementById("lightbox-price").textContent = `Est. Rs. ${product.price.toLocaleString()}`;
+            document.getElementById("lightbox-desc").textContent = product.description;
+
+            const sizesContainer = document.getElementById("lightbox-sizes");
+            const renderLightboxSizes = () => {
+                const current = selectedSizes[product.id];
+                sizesContainer.innerHTML = product.sizes.map(sz => `
+                    <button type="button" onclick="selectLightboxSize(${product.id}, '${sz}')"
+                            class="px-3 py-1.5 rounded-xl text-xs font-bold border transition-all ${
+                                current === sz
+                                ? 'bg-brand-600 text-white border-brand-600'
+                                : 'bg-slate-50 text-slate-700 border-slate-200 hover:border-brand-400'
+                            }">
+                        ${sz}
+                    </button>
+                `).join('');
+            };
+            window.selectLightboxSize = (id, sz) => {
+                selectedSizes[id] = sz;
+                renderLightboxSizes();
+                renderProducts();
+            };
+            renderLightboxSizes();
+
+            document.getElementById("lightbox-add-btn").onclick = () => {
+                addToCart(product.id);
+                closeLightbox();
+            };
+
+            const modal = document.getElementById("lightbox-modal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+        }
+
+        function closeLightbox() {
+            const modal = document.getElementById("lightbox-modal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        /**
+         * Show custom toast message
+         */
+        let toastTimeout;
+        function showToast(message, isWarning = false) {
+            const toast = document.getElementById("toast");
+            const toastMsg = document.getElementById("toast-msg");
+            const toastIcon = document.getElementById("toast-icon");
+
+            toastMsg.textContent = message;
+            toastIcon.className = isWarning
+                ? "fa-solid fa-circle-exclamation text-amber-400 text-base"
+                : "fa-solid fa-circle-check text-emerald-400 text-base";
+
+            toast.classList.remove("opacity-0", "translate-y-4");
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add("opacity-0", "translate-y-4");
+            }, 2600);
+        }
+
+        // Initial Render on Page Load
+        window.addEventListener("DOMContentLoaded", () => {
+            renderProducts();
+            updateCartUI();
+            handlePaymentMethodChange();
+        });
+    </script>
+</body>
+</html>
